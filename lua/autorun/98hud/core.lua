@@ -110,9 +110,11 @@ local hide = {
 }
 hook.Add('HUDShouldDraw', '98hud', function(name)
   if not W98HUD:GetEnabledConVar() then return end
+  local localplayer = LocalPlayer()
+  if not IsValid(localplayer) then return end
   local health = W98HUD:GetHealthConVar() > 0
   local ammo = W98HUD:GetAmmoConVar() > 0
-  hide[DAMAGE] = LocalPlayer().Alive and not LocalPlayer():Alive()
+  hide[DAMAGE] = localplayer.Alive and not localplayer:Alive()
   hide[HEALTH] = health
   hide[BATTERY] = health
   hide[AMMO] = ammo

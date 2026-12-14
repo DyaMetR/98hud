@@ -1,7 +1,7 @@
 --[[------------------------------------------------------------------
   Windows 98 styled HUD
-  Version 2.0.2
-  May 14th, 2022
+  Version 2.0.3
+  December 14th, 2026
 
   Made by DyaMetR
   * full credits found in the details below
@@ -12,9 +12,8 @@ W98HUD = {}
 if CLIENT then
   -- addon information
   W98HUD.name = '9XHUD'
-  W98HUD.category = 'DyaMetR'
-  W98HUD.version = '2.0.2'
-  W98HUD.date = 'May 14th, 2022'
+  W98HUD.version = '2.0.3'
+  W98HUD.date = 'December 14th, 2026'
   W98HUD.credits = { -- {name, contribution}
     {'DyaMetR', 'Developer'},
     {'Matsilagi', 'Reference material\nPorting all 75 themes\nTesting'},
