@@ -9,7 +9,7 @@ local UID = '98hud'
 -- populate tool menu
 hook.Add('PopulateToolMenu', UID, function()
   -- add option
-  spawnmenu.AddToolMenuOption('Utilities', '#spawnmenu.utilities.settings', UID, W98HUD.name, nil, nil, function(panel)
+  spawnmenu.AddToolMenuOption('Utilities', W98HUD.name, UID, '#spawnmenu.utilities.settings', nil, nil, function(panel)
     panel:ClearControls()
     panel:CheckBox('Enabled', '98hud_enabled')
     panel:Help('\nLayout') -- separator
